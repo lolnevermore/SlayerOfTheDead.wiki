@@ -1,4 +1,4 @@
-## Week 
+## Week 4
 ### Tansher Chowdhury - Minutes. 
 
 * Date, time:	11/02 2022 11:00 am
@@ -19,7 +19,7 @@ Participants:
 
 * Item 3: Seb B. has been working on props and environment. 
 
-## Week 6.2
+## Week 6
 
 * Date, time: 25/02 2022 11:00 am 
 * Location: KW102
