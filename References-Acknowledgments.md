@@ -19,10 +19,13 @@ NYFA Student Resources. 2015. Game Trends: Zombies Out, But Survival Horror More
 ## Textures 
 Wood Texture
 https://images.pexels.com/photos/82256/pexels-photo-82256.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260
+
 Wood Texture Two
 https://www.pexels.com/photo/brown-surface-129728/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels
+
 Metal Texture
 https://www.flickr.com/photos/shaireproductions/7501404862
+
 Wood Texture Three
 https://www.pexels.com/photo/brown-wooden-board-172284/
 
