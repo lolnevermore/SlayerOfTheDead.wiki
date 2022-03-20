@@ -37,6 +37,6 @@ Participants:
 
 * Item 2: Sami has implemented the map into the game, in Unity. 
 
-* Item 3: Burford has added some props into the game and a mechanic of a moving lift. Burford has recorded and commentated on a video for the trailer of the game's alpha.
+* Item 3: Burford has added some props into the game and a mechanic of a moving lift. Burford has recorded and commentated on a video for the trailer of the game's beta.
 
 * Item 4: Tansher has completed the player's movement with the jump, walking and running, as well as her first person perspective. 
