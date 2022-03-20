@@ -16,10 +16,12 @@ NYFA Student Resources. 2015. Game Trends: Zombies Out, But Survival Horror More
 28 Days Later. 2002. [film] Directed by D. Boyle. United Kingdom: DNA Films and UK Film Council. 
 
 # Third-Party Royalty-Free Assets
-## Textures 
-Wood Texture
+## Textures
 FWStudios accreditation
-https://www.pexels.com/@fwstudio-33348?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels
+
+https://www.pexels.com/@fwstudio-33348?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels 
+
+Wood Texture
 
 https://images.pexels.com/photos/82256/pexels-photo-82256.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260
 
@@ -27,14 +29,16 @@ Wood Texture Two
 
 https://www.pexels.com/photo/brown-surface-129728/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels
 
-Metal Texture
-
-https://www.flickr.com/photos/shaireproductions/7501404862
-
 Wood Texture Three
 
 https://www.pexels.com/photo/brown-wooden-board-172284/
 https://www.pexels.com/@fwstudio-33348?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels
+
+
+
+Metal Texture
+
+https://www.flickr.com/photos/shaireproductions/7501404862
 
 
 
