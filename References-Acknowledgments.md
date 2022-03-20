@@ -3,6 +3,7 @@
 The opening scene of this film depicts a man waking up in a building, at a vacant place in London; 28 days after the zombie apocalypse outbreak. This inspired us to have the setting of our game to be an abandoned building, in the form of a school or hospital. (28 Days Later, 2002).
 
 **Japanese school inspiration**
+
 https://www.bing.com/images/search?view=detailV2&ccid=VzmW%2bEKC&id=A0230185B7D87E16A80F23EA2656094388481BFD&thid=OIP.VzmW-EKCM-eEqvtlHLNE3wHaEK&mediaurl=https%3a%2f%2fi.pinimg.com%2foriginals%2f53%2f8d%2f79%2f538d798ea7485a214a6abfee5800a577.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.573996f8428233e784aafb651cb344df%3frik%3d%252fRtIiEMJVibqIw%26pid%3dImgRaw%26r%3d0&exph=900&expw=1600&q=japanese+school+interior&simid=608012170692346059&FORM=IRPRST&ck=967D999368BCDC67EEC0FB99704EC4E3&selectedIndex=3&ajaxhist=0&ajaxserp=0
 
 # References
@@ -21,22 +22,20 @@ FWStudios accreditation
 
 https://www.pexels.com/@fwstudio-33348?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels 
 
-Wood Texture
+**Wood Texture**
 
 https://images.pexels.com/photos/82256/pexels-photo-82256.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260
 
-Wood Texture Two
+**Wood Texture Two**
 
 https://www.pexels.com/photo/brown-surface-129728/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels
 
-Wood Texture Three
+**Wood Texture Three**
 
 https://www.pexels.com/photo/brown-wooden-board-172284/
-https://www.pexels.com/@fwstudio-33348?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels
 
 
-
-Metal Texture
+**Metal Texture**
 
 https://www.flickr.com/photos/shaireproductions/7501404862
 
