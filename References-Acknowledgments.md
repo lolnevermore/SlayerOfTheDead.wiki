@@ -29,16 +29,16 @@ Images.pexels.com. 2022. Wood texture. [online] Available at: <https://www.pexel
 
 **Wood Texture Two**
 
-https://www.pexels.com/photo/brown-surface-129728/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels
+Pexels.com. 2022. Photo by FWStudio on Pexels. [online] Available at: <https://www.pexels.com/photo/brown-surface-129728/?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels> [Accessed 22 March 2022].
 
 **Wood Texture Three**
 
-https://www.pexels.com/photo/brown-wooden-board-172284/
+Pexels.com. 2022. Photo by FWStudio on Pexels. [online] Available at: <https://www.pexels.com/photo/brown-wooden-board-172284/> [Accessed 22 March 2022].
 
 
 **Metal Texture**
 
-https://www.flickr.com/photos/shaireproductions/7501404862
+Flickr. 2022. Brushed Metal Surface. [online] Available at: <https://www.flickr.com/photos/shaireproductions/7501404862> [Accessed 22 March 2022].
 
 
 
@@ -46,6 +46,6 @@ https://www.flickr.com/photos/shaireproductions/7501404862
 ## Audio
 **Zombie Sound Effects**
 
-https://www.youtube.com/watch?v=uSDg6d1C2ts&t=4s
+Doe, J., 2014. FREE Zombie Sound Effects. [video] Available at: <https://www.youtube.com/watch?v=uSDg6d1C2ts&t=4s> [Accessed 22 March 2022].
 
 ...
