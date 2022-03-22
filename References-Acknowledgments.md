@@ -25,7 +25,7 @@ Pexels.com. 2022. FWStudio · Photography. [online] Available at: <https://www.p
 
 **Wood Texture**
 
-https://images.pexels.com/photos/82256/pexels-photo-82256.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260
+Images.pexels.com. 2022. Wood texture. [online] Available at: <https://www.pexels.com/photo/wood-grain-82256/> [Accessed 22 March 2022].
 
 **Wood Texture Two**
 
