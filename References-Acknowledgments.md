@@ -20,7 +20,8 @@ NYFA Student Resources. 2015. Game Trends: Zombies Out, But Survival Horror More
 ## Textures
 FWStudios accreditation
 
-https://www.pexels.com/@fwstudio-33348?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels 
+Pexels.com. 2022. FWStudio · Photography. [online] Available at: <https://www.pexels.com/@fwstudio-33348?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels> [Accessed 22 March 2022].
+
 
 **Wood Texture**
 
