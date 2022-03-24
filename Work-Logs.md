@@ -12,7 +12,16 @@
 
 
 
-Seb Burford
+# Sebastian Burford
+
+* Modelling, texturing, and the placement of Chairs, tables, blackboards and cupboards into Unity. 
+
+* Cinematic - Souring a suitable character from mixamo which matches the design, with adjusting textures of clothes to match school uniform. 
+
+* Souring a suitable character from Mixamo which matches the design, with adjusting textures of clothes to match school uniform. 
+
+* 
+
 
 
 
