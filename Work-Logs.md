@@ -21,6 +21,8 @@ Rigging and key-frame animating Sarah and the scene in MAYA 2022, editing and re
 
 * Sourced zombies from Mixamo, and programmed the animations: attack and walking, for the zombies. 
 
+* Lift Mechanic designed and programmed.
+
 
 # Sami Ali
 
