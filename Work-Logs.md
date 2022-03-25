@@ -31,6 +31,5 @@
 
 * Door scripting: Scripts to open doors
 
-* Destructible Objects: Scripts for breaking objects
 
 
