@@ -16,11 +16,10 @@
 
 * Modelling, texturing, and the placement of Chairs, tables, blackboards and cupboards into Unity. 
 
-* Cinematic - Souring a suitable character from mixamo which matches the design, with adjusting textures of clothes to match school uniform. 
+* Cinematic - Sourcing a suitable character from Mixamo which matches the design, with adjusting textures of clothes to match school uniform. 
+Rigging and animating Sarah and the scene in MAYA 2022, and adding scripts to implement cinematic into Unity in the game. 
 
-* Souring a suitable character from Mixamo which matches the design, with adjusting textures of clothes to match school uniform. 
-
-* 
+* Sourced zombies from Mixamo, and programmed the animations: attack and walking, for the zombies. 
 
 
 # Sami Ali
