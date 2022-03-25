@@ -23,6 +23,14 @@
 * 
 
 
+# Sami Ali
 
+* Modelling: School building, Roof Fence,  Windows, Stairs, Doors, Bench, Light Fixture, Lockers
+
+* Texturing: Textured models 
+
+* Door scripting: Scripts to open doors
+
+* Destructible Objects: Scripts for breaking objects
 
 
