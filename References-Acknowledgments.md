@@ -54,4 +54,9 @@ Doe, J., 2014. FREE Zombie Sound Effects. [video] Available at: <https://www.you
 
 DiAngelo, M., 2022. Wind. [online] SoundBible. Available at: <https://soundbible.com/1810-Wind.html#> [Accessed 25 March 2022].
 
+
+### Voice acting
+
+Voice acting for our character Sarah Masaki by Samantha Burton. All appreciation and consent provided from fellow colleague at the University of Greenwich. 
+
 ...
