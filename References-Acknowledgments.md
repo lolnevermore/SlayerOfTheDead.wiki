@@ -4,7 +4,7 @@ The opening scene of this film depicts a man waking up in a building, at a vacan
 
 **Japanese school inspiration**
 
-https://www.bing.com/images/search?view=detailV2&ccid=VzmW%2bEKC&id=A0230185B7D87E16A80F23EA2656094388481BFD&thid=OIP.VzmW-EKCM-eEqvtlHLNE3wHaEK&mediaurl=https%3a%2f%2fi.pinimg.com%2foriginals%2f53%2f8d%2f79%2f538d798ea7485a214a6abfee5800a577.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.573996f8428233e784aafb651cb344df%3frik%3d%252fRtIiEMJVibqIw%26pid%3dImgRaw%26r%3d0&exph=900&expw=1600&q=japanese+school+interior&simid=608012170692346059&FORM=IRPRST&ck=967D999368BCDC67EEC0FB99704EC4E3&selectedIndex=3&ajaxhist=0&ajaxserp=0
+n.d. Japanese school classroom. [image] Available at: <https://www.bing.com/images/search?view=detailV2&ccid=VzmW%2bEKC&id=A0230185B7D87E16A80F23EA2656094388481BFD&thid=OIP.VzmW-EKCM-eEqvtlHLNE3wHaEK&mediaurl=https%3a%2f%2fi.pinimg.com%2foriginals%2f53%2f8d%2f79%2f538d798ea7485a214a6abfee5800a577.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.573996f8428233e784aafb651cb344df%3frik%3d%252fRtIiEMJVibqIw%26pid%3dImgRaw%26r%3d0&exph=900&expw=1600&q=japanese+school+interior&simid=608012170692346059&FORM=IRPRST&ck=967D999368BCDC67EEC0FB99704EC4E3&selectedIndex=3&ajaxhist=0&ajaxserp=0> [Accessed 25 March 2022].
 
 # References
 …
