@@ -48,4 +48,8 @@ Flickr. 2022. Brushed Metal Surface. [online] Available at: <https://www.flickr.
 
 Doe, J., 2014. FREE Zombie Sound Effects. [video] Available at: <https://www.youtube.com/watch?v=uSDg6d1C2ts&t=4s> [Accessed 22 March 2022].
 
+**Wind**
+
+DiAngelo, M., 2022. Wind. [online] SoundBible. Available at: <https://soundbible.com/1810-Wind.html#> [Accessed 25 March 2022].
+
 ...
