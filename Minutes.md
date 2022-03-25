@@ -40,3 +40,29 @@ Participants:
 * Item 3: Burford has added some props into the game and a mechanic of a moving lift. Burford has recorded and commentated on a video for the trailer of the game's beta.
 
 * Item 4: Tansher has completed the player's movement with the jump, walking and running, as well as her first person perspective. 
+
+* Week 10 
+Members attened:
+
+Tansher chowdhury
+
+Sebastian Burford
+
+Sami Ali 
+
+
+* Presentation complete
+
+* Video demo complete 
+
+* Cinematic added
+
+* Building with textures added 
+
+* Zombies added
+
+* Bullets added
+
+* Damage and health added
+
+* Crucial game mechanics are complete and work, killing zombies with the gun and its bullets, and the zombies attack you with melee damage. 
