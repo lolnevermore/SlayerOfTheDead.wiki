@@ -17,11 +17,15 @@
 * Modelling, texturing, and the placement of Chairs, tables, blackboards and cupboards into Unity. 
 
 * Cinematic - Full process of cinematic complete. Sourcing a suitable character from Mixamo which matches the design, with adjusting textures of clothes to match school uniform. 
-Rigging and key-frame animating Sarah and the scene in MAYA 2022, editing and rendering in AFTER EFFECTS 2022 and adding scripts to implement cinematic into Unity in the game.
+Rigging and key-frame animating Sarah and the scene in MAYA 2022, editing and rendering in AFTER EFFECTS 2022 and adding scripts to implement cinematic into Unity in the game. Thank you Samantha Burton who I recorded the voice acting from for our character Sarah Masaki. 
 
 * Sourced zombies from Mixamo, and programmed the animations: attack and walking, for the zombies. 
 
 * Lift Mechanic designed and programmed.
+
+* Created a Navigation Mesh for the zombies, and programmed their AI. 
+
+* Helped with Level Design through the placement of cover, obstacles, out of bounds areas, QA was done so you can't jump off the roof. 
 
 
 # Sami Ali
