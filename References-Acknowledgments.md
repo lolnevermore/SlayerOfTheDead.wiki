@@ -40,7 +40,9 @@ Pexels.com. 2022. Photo by FWStudio on Pexels. [online] Available at: <https://w
 
 Flickr. 2022. Brushed Metal Surface. [online] Available at: <https://www.flickr.com/photos/shaireproductions/7501404862> [Accessed 22 March 2022].
 
+## Models and Animations
 
+Mixamo.com. 2022. Mixamo. [online] Available at: <https://www.mixamo.com/#/?page=1&query=zombie> [Accessed 25 March 2022].
 
 
 ## Audio
