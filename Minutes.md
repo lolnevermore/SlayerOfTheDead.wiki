@@ -41,10 +41,12 @@ Participants:
 
 * Item 4: Tansher has completed the player's movement with the jump, walking and running, as well as her first person perspective. 
 
-* Week 10 
-Members attened:
 
-Tansher chowdhury
+## Week 10 
+
+Members attended:
+
+Tansher Chowdhury
 
 Sebastian Burford
 
