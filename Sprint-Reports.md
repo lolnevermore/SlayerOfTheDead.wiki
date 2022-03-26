@@ -4,7 +4,7 @@
 ## Sprint Report 1
 [Sprint Report Week 1.pdf](https://github.com/lolnevermore/SlayerOfTheDead/files/8345960/Sprint.Report.Week.1.pdf)
 
-## Sprint Report 1
+## Sprint Report 2
 [Sprint Report 2.pdf](https://github.com/lolnevermore/SlayerOfTheDead/files/8356434/Sprint.Report.2.pdf)
 
 ## Sprint Report 3
