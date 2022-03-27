@@ -27,7 +27,9 @@ Rigging and key-frame animating Sarah and the scene in MAYA 2022, editing and re
 
 * Helped with Level Design through the placement of cover, obstacles, out of bounds areas, QA was done so you can't jump off the roof. 
 
-* Burford was the scum master for sprint report 3
+* Burford was the scum master for sprint report 3.
+
+* Burford was delegated the task of doing the sprint report four; I was redirected to be scrum master for this report. 
 
 * Burford took some leadership on designing and creating the PowerPoint for the presentation. 
 
