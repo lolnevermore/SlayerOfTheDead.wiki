@@ -10,4 +10,6 @@
 ## Sprint Report 3
 [Sprint Report 3.pdf](https://github.com/lolnevermore/SlayerOfTheDead/files/8304506/Sprint.Report.3.pdf)
 
+## Sprint Report 4
+[Sprint Report 4.pdf](https://github.com/lolnevermore/SlayerOfTheDead/files/8358679/Sprint.Report.4.pdf)
 
