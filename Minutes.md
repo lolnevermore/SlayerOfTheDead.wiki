@@ -68,3 +68,5 @@ Sami Ali
 * Damage and health added
 
 * Crucial game mechanics are complete and work, killing zombies with the gun and its bullets, and the zombies attack you with melee damage. 
+
+* All four sprint reports finished. 
